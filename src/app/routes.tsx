@@ -1,7 +1,7 @@
 import { Route, Routes } from 'react-router-dom'
 import { LoginPage, RequireAuth } from '@/modules/auth'
 import { UsersSettingsPage } from '@/modules/users'
-import { OverviewPage } from '@/modules/overview/pages/OverviewPage'
+import { OverviewPage } from '@/modules/overview/OverviewPage'
 import { DashboardsPage } from '@/modules/dashboards/pages/DashboardsPage'
 import { AiChatPage } from '@/modules/ai-chat/pages/AiChatPage'
 import { AssetsTagsPage } from '@/modules/assets/pages/AssetsTagsPage'
