@@ -22,14 +22,14 @@ export default function OverviewPage() {
         <header className="overview__header">
           <h1>Plant Overview</h1>
           <button className="btn">Switch dashboard ▾</button>
-
-          <div className={collapsed ? 'overview overview--collapsed' : 'overview'}>
+          <div className="overview__header-right">
             <select className="btn" value={range} onChange={(e) => setRange(e.target.value)}>
               <option value="1h">Last hour</option>
               <option value="24h">Last 24 hours</option>
               <option value="7d">Last 7 days</option>
             </select>
-            <button className="btn">Edit layout</button>
+
+             <button className="btn">Edit layout</button>
             <button className="btn btn--primary">+ Add widget</button>
           </div>
         </header>
